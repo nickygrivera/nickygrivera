@@ -51,6 +51,21 @@ Juego de cartas táctico por turnos sobre tablero isométrico, desarrollado en e
 
 ## `> all_projects/`
 
+### ❄️ Rolling Ball
+![Unreal](https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Blueprints](https://img.shields.io/badge/Blueprints-313131?style=flat-square&logo=unrealengine&logoColor=white)
+![Genre](https://img.shields.io/badge/Género-Rolling_Ball-5DADE2?style=flat-square)
+
+Rolling Ball en **Unreal Engine 5** en el que controlas una bola de nieve que baja por la montaña hasta la plaza del pueblo. Cuantos más copos recoge, más grande y pesada se vuelve; las hogueras la derriten y los muros de hielo solo se rompen si lleva suficiente nieve. Si llega a la meta con 55 de nieve, se convierte en el muñeco de nieve del pueblo.
+
+- ⚪ **Crecimiento por físicas:** un componente propio en C++ controla la nieve y, a partir de ella, cambia el tamaño y la masa de la bola sin que pierda velocidad.
+- 🔁 **Game loop completo:** cuenta atrás, partida con tiempo límite, victoria o derrota, reintentar, pausa y menú principal, todo controlado por estados en el GameMode.
+- 🧩 **Arquitectura:** lógica en C++ con Blueprints hijos para ajustar valores; pickups y obstáculos con clases base y herencia, y comunicación entre clases con delegados.
+
+[![Ver repositorio](https://img.shields.io/badge/Ver_Repositorio-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nickygrivera/RollingBall27)
+
+---
 ### 🌙 Dream Eater
 ![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=flat-square&logo=unity&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
